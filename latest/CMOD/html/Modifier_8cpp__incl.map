@@ -1,6 +1,6 @@
 <map id="CMOD/src/Modifier.cpp" name="CMOD/src/Modifier.cpp">
 <area shape="rect" id="Node000001" title=" " alt="" coords="937,5,1105,33"/>
-<area shape="rect" id="Node000002" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, bend, etc.)." alt="" coords="924,81,1009,109"/>
+<area shape="rect" id="Node000002" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, ring_mod, bend, etc.)." alt="" coords="924,81,1009,109"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1013,32,987,71,983,66,1009,35"/>
 <area shape="rect" id="Node000028" href="$Random_8h.html" title=" " alt="" coords="1033,81,1120,109"/>
 <area shape="poly" id="edge28_Node000001_Node000028" title=" " alt="" coords="1032,31,1060,70,1055,68,1030,36"/>

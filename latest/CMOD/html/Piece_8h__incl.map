@@ -18,7 +18,7 @@
 <area shape="poly" id="edge26_Node000002_Node000027" title=" " alt="" coords="1346,101,1625,158,1620,159,1346,106"/>
 <area shape="rect" id="Node000028" href="$Define_8h.html" title="Project&#45;wide tuning constants and audible&#45;range limits for CMOD." alt="" coords="1123,459,1198,487"/>
 <area shape="poly" id="edge77_Node000002_Node000028" title=" " alt="" coords="1268,98,1220,105,1158,114,1091,132,1027,159,974,189,935,219,906,255,879,309,874,327,873,343,877,358,884,372,909,396,943,417,984,433,1028,446,1111,465,1105,465,1026,451,982,438,941,421,905,400,880,375,872,360,868,343,869,326,874,307,901,252,932,215,971,185,1025,154,1089,127,1157,109,1220,99,1273,97"/>
-<area shape="rect" id="Node000029" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, bend, etc.)." alt="" coords="987,308,1072,336"/>
+<area shape="rect" id="Node000029" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, ring_mod, bend, etc.)." alt="" coords="987,308,1072,336"/>
 <area shape="poly" id="edge80_Node000002_Node000029" title=" " alt="" coords="1268,97,1230,103,1183,113,1135,131,1093,159,1068,189,1052,225,1041,262,1035,294,1031,291,1036,260,1047,224,1064,187,1089,155,1132,126,1181,108,1229,98,1274,96"/>
 <area shape="rect" id="Node000030" href="$Event_8h.html" title="Core Event class — the common base for every layer in a DISSCO composition tree (top,..." alt="" coords="1469,232,1540,260"/>
 <area shape="poly" id="edge78_Node000002_Node000030" title=" " alt="" coords="1326,107,1478,223,1473,223,1325,112"/>

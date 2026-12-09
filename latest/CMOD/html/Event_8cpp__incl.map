@@ -133,7 +133,7 @@
 <area shape="poly" id="edge87_Node000041_Node000034" title=" " alt="" coords="1376,94,1461,96,1564,105,1614,113,1659,123,1695,137,1719,155,1727,172,1728,196,1717,255,1696,318,1675,371,1671,367,1691,316,1712,253,1723,195,1722,173,1715,158,1693,142,1657,128,1613,118,1564,110,1461,102,1376,99"/>
 <area shape="poly" id="edge107_Node000041_Node000035" title=" " alt="" coords="1375,95,1451,99,1541,109,1623,126,1654,139,1675,155,1684,179,1682,213,1671,252,1653,295,1610,381,1570,448,1567,444,1605,378,1648,293,1666,250,1676,212,1679,180,1671,158,1652,144,1622,131,1541,114,1451,104,1376,100"/>
 <area shape="poly" id="edge88_Node000041_Node000040" title=" " alt="" coords="1375,93,1471,94,1590,101,1648,109,1700,120,1742,135,1770,155,1781,171,1787,188,1790,226,1784,263,1774,295,1771,292,1779,262,1785,226,1782,190,1776,173,1766,159,1739,140,1698,125,1647,114,1589,107,1471,99,1376,98"/>
-<area shape="rect" id="Node000042" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, bend, etc.)." alt="" coords="1307,384,1392,411"/>
+<area shape="rect" id="Node000042" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, ring_mod, bend, etc.)." alt="" coords="1307,384,1392,411"/>
 <area shape="poly" id="edge80_Node000041_Node000042" title=" " alt="" coords="1337,107,1350,369,1346,367,1334,111"/>
 <area shape="rect" id="Node000043" href="$Piece_8h.html" title="Top&#45;level composition object and supporting filesystem helpers." alt="" coords="1102,157,1170,184"/>
 <area shape="poly" id="edge89_Node000041_Node000043" title=" " alt="" coords="1297,110,1186,154,1184,149,1302,108"/>

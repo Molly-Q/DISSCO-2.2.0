@@ -1,11 +1,9 @@
 <map id="Partial::xml_read" name="Partial::xml_read">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,126,137,154"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,87,137,115"/>
 <area shape="rect" id="Node000002" href="$classXmlReader_1_1xmltag.html#a4106875a07a0bf0080e0bc4e396da589" title=" " alt="" coords="212,40,368,85"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,123,184,94,206,89,202,91,186,100,110,128"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,87,200,77,195,80,138,92"/>
 <area shape="rect" id="Node000006" href="$classParameterLib.html#a0f210f2092675bfccd5694cccf3aa372" title=" " alt="" coords="185,109,395,170"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="137,137,171,139,166,141,138,142"/>
-<area shape="rect" id="Node000007" href="$classPartial.html#afb95a8f645988614c89ae5c23146d1a7" title=" " alt="" coords="219,195,361,223"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="108,152,186,180,216,191,211,191,184,185,107,157"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="137,110,172,118,166,119,137,115"/>
 <area shape="rect" id="Node000003" href="$classXmlReader_1_1xmltag.html#ad6a217ae1be50cb448b51b8334ccb9e0" title=" " alt="" coords="443,5,598,50"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="367,48,430,41,425,42,368,53"/>
 <area shape="rect" id="Node000005" href="$classXmlReader_1_1xmltag.html#a16c5fda9a7e0f4c3c55b449fc9205e46" title=" " alt="" coords="443,75,598,119"/>

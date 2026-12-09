@@ -16,7 +16,7 @@
 <area shape="poly" id="edge95_Node000001_Node000013" title=" " alt="" coords="2056,37,1925,84,1724,159,1545,234,1544,229,1722,154,1923,78,2051,39"/>
 <area shape="rect" id="Node000015" href="$ModParser_8h.html" title="Expression parser for modular&#45;arithmetic sieve definitions." alt="" coords="156,157,324,184"/>
 <area shape="poly" id="edge96_Node000001_Node000015" title=" " alt="" coords="2014,21,1633,24,1112,31,853,38,625,49,450,64,388,73,348,83,318,99,291,119,252,158,248,155,287,115,315,94,346,79,387,68,449,59,625,44,853,33,1112,25,1633,18,2019,20"/>
-<area shape="rect" id="Node000018" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, bend, etc.)." alt="" coords="606,232,759,260"/>
+<area shape="rect" id="Node000018" href="$Modifier_8h.html" title="Per&#45;note synthesis modifier (tremolo, vibrato, ring_mod, bend, etc.)." alt="" coords="606,232,759,260"/>
 <area shape="poly" id="edge97_Node000001_Node000018" title=" " alt="" coords="2014,22,1876,29,1697,39,1497,57,1298,84,1128,118,963,161,723,234,721,229,962,156,1127,113,1297,78,1497,51,1696,34,1876,24,2019,21"/>
 <area shape="rect" id="Node000020" href="$Patter_8h.html" title="Pattern generator that emits one value per call." alt="" coords="1735,157,1873,184"/>
 <area shape="poly" id="edge101_Node000001_Node000020" title=" " alt="" coords="2073,39,1832,159,1830,154,2068,41"/>
