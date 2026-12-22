@@ -5,7 +5,7 @@ var searchData=
   ['carrier_5fphase_2',['CARRIER_PHASE',['../Partial_8h.html#ad32e52ba876fe18e207dfcf53b0e9372aee3073908912b0bf6db498c835d74ebc',1,'Partial.h']]],
   ['channel_5fanticlip_3',['CHANNEL_ANTICLIP',['../classScore.html#a6daea7ead2f1a0f0e1d9c031449f8bd3a8ddd5c8ef8d33a955c039aad57fe388c',1,'Score']]],
   ['channel_5fscale_4',['CHANNEL_SCALE',['../classScore.html#a6daea7ead2f1a0f0e1d9c031449f8bd3aa100b521d52ecb226fb9ffdc50100c20',1,'Score']]],
-  ['checkscoremultitracklength_5',['checkScoreMultiTrackLength',['../classScore.html#a3a4fd110381c2d6dea6d7d84edf094c7',1,'Score']]],
+  ['checkscoremultitracklength_5',['checkScoreMultiTrackLength',['../classScore.html#aa59ebf543108fd110cb567c0f2819954',1,'Score']]],
   ['children_6',['children',['../classXmlReader_1_1xmltag.html#aaeae8d79e742ec6b36ae59824447263f',1,'XmlReader::xmltag']]],
   ['clip_7',['CLIP',['../classScore.html#a6daea7ead2f1a0f0e1d9c031449f8bd3a2a77b1ffdebf2f572743c8130252931e',1,'Score']]],
   ['clipping_8',['CLIPPING',['../namespaceStageProfiler.html#a3796dfaa588a18d8ee9aac5c591167e1a6bbfcbe3bdc47e4722a8be2c631ea9c7',1,'StageProfiler']]],
@@ -19,10 +19,11 @@ var searchData=
   ['constant_16',['Constant',['../classConstant.html',1,'Constant'],['../classConstant.html#a2b802f7c3bc33113fb7bbe4a1208f7a7',1,'Constant::Constant()']]],
   ['constant_2ecpp_17',['Constant.cpp',['../Constant_8cpp.html',1,'']]],
   ['constant_2eh_18',['Constant.h',['../Constant_8h.html',1,'']]],
-  ['constructorcommon_19',['ConstructorCommon',['../classReverb.html#a1b9f4baa454ce4524a88aa2f79f6584f',1,'Reverb']]],
-  ['create_5fdv_5ffrom_5fxml_20',['create_dv_from_xml',['../classDynamicVariable.html#afcd9e37f0d36f06d24293476606ca6ce',1,'DynamicVariable']]],
-  ['cubic_5fspline_21',['CUBIC_SPLINE',['../Types_8h.html#afe289733af5a151e49b7dadc43a70a8ca13480ea7779c90806a9fa4ef70322ebc',1,'Types.h']]],
-  ['cubicsplineinterpolator_22',['CubicSplineInterpolator',['../classCubicSplineInterpolator.html',1,'CubicSplineInterpolator'],['../classCubicSplineInterpolator.html#a9aa93399ff2e216137282712e256735c',1,'CubicSplineInterpolator::CubicSplineInterpolator()']]],
-  ['cubicsplineinterpolatoriterator_23',['CubicSplineInterpolatorIterator',['../classCubicSplineInterpolatorIterator.html',1,'CubicSplineInterpolatorIterator'],['../classCubicSplineInterpolatorIterator.html#a0f2350396fff79c33907b7a745ade26a',1,'CubicSplineInterpolatorIterator::CubicSplineInterpolatorIterator()']]],
-  ['cursearch_24',['curSearch',['../classXmlReader_1_1xmltagset.html#adee887925057a67155d6febc5e8683e2',1,'XmlReader::xmltagset']]]
+  ['constantlookup_19',['constantLookup',['../classEnvelope.html#a709d460360d75975ef16db5067604e79',1,'Envelope']]],
+  ['constructorcommon_20',['ConstructorCommon',['../classReverb.html#a1b9f4baa454ce4524a88aa2f79f6584f',1,'Reverb']]],
+  ['create_5fdv_5ffrom_5fxml_21',['create_dv_from_xml',['../classDynamicVariable.html#afcd9e37f0d36f06d24293476606ca6ce',1,'DynamicVariable']]],
+  ['cubic_5fspline_22',['CUBIC_SPLINE',['../Types_8h.html#afe289733af5a151e49b7dadc43a70a8ca13480ea7779c90806a9fa4ef70322ebc',1,'Types.h']]],
+  ['cubicsplineinterpolator_23',['CubicSplineInterpolator',['../classCubicSplineInterpolator.html',1,'CubicSplineInterpolator'],['../classCubicSplineInterpolator.html#a9aa93399ff2e216137282712e256735c',1,'CubicSplineInterpolator::CubicSplineInterpolator()']]],
+  ['cubicsplineinterpolatoriterator_24',['CubicSplineInterpolatorIterator',['../classCubicSplineInterpolatorIterator.html',1,'CubicSplineInterpolatorIterator'],['../classCubicSplineInterpolatorIterator.html#a0f2350396fff79c33907b7a745ade26a',1,'CubicSplineInterpolatorIterator::CubicSplineInterpolatorIterator()']]],
+  ['cursearch_25',['curSearch',['../classXmlReader_1_1xmltagset.html#adee887925057a67155d6febc5e8683e2',1,'XmlReader::xmltagset']]]
 ];
